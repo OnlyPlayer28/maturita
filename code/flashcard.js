@@ -1,6 +1,7 @@
 var isShowingQuestion = true;
 var currentQuestion = 0;
 var currentQuestionSet=[];
+var saved = false;
 
 function onReactionButtonClick(id){
     if(id == "yes"){
@@ -37,6 +38,8 @@ function setFirstQuestion() {
 
     document.getElementById("yes").style.opacity = 0;
     document.getElementById("no").style.opacity = 0;
+    document.getElementById("add").style.opacity = 0;
+    document.getElementById("bookmark").style.opacity = 0;
 
 }
 function setDisplayQuestionNumber(){
@@ -51,17 +54,47 @@ function onFlashcardClick(iniciatedByButton = false) {
         isShowingQuestion = false;
         document.getElementById("yes").style.opacity = 1;
         document.getElementById("no").style.opacity = 1;
+        document.getElementById("add").style.opacity = 1;
+        document.getElementById("bookmark").style.opacity = 0;
     } else {
         localStorage.setItem("totalQuestions",Number(localStorage.getItem("totalQuestions")) + 1);
+        saved = false;
         currentQuestion += 1;
         setNextQuestion();
         isShowingQuestion = true;
         document.getElementById("yes").style.opacity = 0;
         document.getElementById("no").style.opacity = 0;
+        document.getElementById("add").style.opacity = 0;
+        document.getElementById("bookmark").style.opacity = 0;
         if(!iniciatedByButton){
             localStorage.setItem("totalCorrect",Number(localStorage.getItem("totalCorrect")) + 1)
         }
     }
 
     setDisplayQuestionNumber();
+}
+function checkIfBookmarked(){
+
+}
+
+function saveCard(){
+    if(!saved){
+        saved = true;
+        document.getElementById("bookmark").style.opacity = 1;
+
+        if(localStorage.getItem("bookmarked") != null){
+            let bookmarks = JSON.parse(localStorage.getItem("bookmarked"));
+            
+            if(!bookmarks.includes(currentQuestionSet[currentQuestion])){
+                bookmarks.push(currentQuestionSet[currentQuestion]);
+            }
+
+            localStorage.setItem("bookmarked", JSON.stringify(bookmarks));
+        } else {
+            localStorage.setItem("bookmarked", JSON.stringify([currentQuestionSet[currentQuestion]]));
+            console.log("added");
+        }
+    } else {
+        return;
+    }
 }

@@ -52,3 +52,19 @@ function generateRandomQuestion(numberOfQuestions = 1,questionSet = ""){
 
     return returnValues;
 }
+
+function generateRandomQuizQuestions(numberOfQuestions = 10){
+
+    var quizQuestions = [];
+    var i = 0;
+
+    var generated = [];
+    while (!(generated in quizQuestions) && (i < numberOfQuestions)) {
+        generated = generateRandomQuestion();
+        if(!(generated in quizQuestions) ){
+            i+=1;
+            quizQuestions.push({question:generated[0].question, answer: generated[0].answer});
+        }
+    }
+    return quizQuestions;
+}

@@ -14,8 +14,8 @@
     <h1 id="title" >Príprava na maturitu</h1>
     <hr>
     <div class="mainPageButtonArea">
-        <a href="pages/flashcardsMenu.html">
-            <button id="startApp">Precvičiť</button>
+        <a href="pages/flashcardQuizPage.html">
+            <button onclick="localStorage.setItem('file',JSON.stringify(generateRandomQuizQuestions()))" id="startApp">Precvičiť</button>
         </a>
         <a href="pages/more.html">
             <button id = "moreOpt">Ďalšie</button>
@@ -25,9 +25,6 @@
         <button id="statsButton">spat</button>
     </a>
     
-    <div id="myChart">
-        <canvas id="mainChart"></canvas>
-    </div>
 
 </body>
 </html>

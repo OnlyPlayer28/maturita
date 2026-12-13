@@ -9,11 +9,13 @@
 <body onload="setFirstQuestion()">
     <script src="../code/flashcard.js"></script>
     <p style="text-align: center;" id="displayQuestionNum">1 z 999</p>
+    <img src="../assets/bookmark_solid.png" style="scale: 5%;  position: absolute;top: -230px; left: 130px;" id="bookmark">
     <div class="flashcard">
         <button id="button">jdshjfjhgfdsu</button>
     </div>
     <div class="flashcardImpressionButtons">
         <button style="background-color: #caffbf; mask-image: url('../assets/thumbs_up.png');" onclick="onReactionButtonClick('yes')" id="yes"></button>
+        <button style="background-color: #9bf6ff ; mask-image: url('../assets/add.png'); scale: 50%;" onclick="saveCard();" id="add"></button>
         <button style="background-color: #ffadad ; mask-image: url('../assets/thumbs_down.png');" onclick="onReactionButtonClick('no')" id="no"></button>
     </div>
 </body>

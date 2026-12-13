@@ -9,7 +9,7 @@
 </head>
 
 <body>
-
+    <script src="../code/questionsManager.js"></script>
     <a href="../index.html">
         <button id="backButton">spat</button>
     </a>
@@ -20,8 +20,8 @@
             </button>
             <p style="font-weight: bold;">Flashcards</p>
         </a>
-        <a href="">
-            <button
+        <a href="flashcardQuizPage.html">
+            <button onclick="localStorage.setItem('file',JSON.stringify(generateRandomQuizQuestions()))"
                 style="background-image: url(../assets/repeat.png); width:96px;height: 96px; background-color: #ffc6ff;"></button>
             <p style="font-weight: bold;">Zopakovať</p>
         </a>
