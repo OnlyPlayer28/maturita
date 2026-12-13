@@ -258,7 +258,7 @@ hr{
 }
 @font-face {
   font-family: customFont; /* set name */
-  src: url(/assets/Solway-Regular); /* url of the font */
+  src: url(../assets/Solway-Regular); /* url of the font */
 }
 
 * {
