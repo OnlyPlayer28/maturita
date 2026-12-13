@@ -1,10 +1,5 @@
 :root{
-    --backdropColorDarker : #F5EBDD;
-    --backdropColorLighter : #F5EBDD;
     --textColor : #413333;
-    --buttonColor: #F2765E;
-    --buttonHoverColor: #f1907d;
-    --secondaryButtonColor: #315B8C;
     --red : #ffadad;
     --orange: #ffd6a5;
     --yellow: #fdffb6;
@@ -73,6 +68,7 @@
     }
 
     #buttonArea button {
+        position: relative;
         display: flex;
         padding: 1%;
         height: 150px;
@@ -84,6 +80,10 @@
         font-size: x-large;
         vertical-align: top;
         text-align: left;
+    }
+
+    #buttonArea p{
+        position: absolute;
     }
 
     #backButton {
@@ -101,7 +101,7 @@
     }
     #statsButton {
         position: fixed;
-        background-color: var(--secondaryButtonColor);
+        background-color: var(--textColor);
         mask-image: url("../assets/stats.png");
         mask-size: contain;
         mask-repeat: no-repeat;
@@ -139,7 +139,6 @@
     .flashcardImpressionButtons button{
         margin-left: auto;
         margin-right: auto; 
-        background-color: var(--secondaryButtonColor);
         mask-size: contain;
         mask-repeat: no-repeat;
         mask-position: center;
@@ -227,7 +226,7 @@ body {
 }
 
 button {
-    background-color: var(--buttonColor);
+    background-color: var(--red);
     cursor: pointer;
     border-radius: 5px;
     border-style:solid;
