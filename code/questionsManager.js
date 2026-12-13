@@ -7,7 +7,7 @@ function randomInt(min,max){
 }
 
 async function loadQuestions(params) {
-    const response = await fetch("../data/questions.json");
+    const response = await fetch("data/questions.json");
     const data = await response.json();
     questions = data;
 
