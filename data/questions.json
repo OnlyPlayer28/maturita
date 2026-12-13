@@ -1,0 +1,434 @@
+[
+    [
+        [
+            "L",
+            "Dráma"
+        ],
+        [
+            {
+                "question": "znaky",
+                "answer": "neprítmonosť rozprávača<br>dejovosť, prítomný čas<br>dialogickosť, hovorovosť"
+            },
+            {
+                "question": "vnútorná kompozícia",
+                "answer": "expozícia<br>kolízia<br>kríza<br>peripetia<br>katastrofa"
+            },
+            {
+                "question": "vonkajšia kompozícia",
+                "answer": "dejstvo - obraz/scéna - výstup<br>replika: <i>prehovor jednej postavy</i><br>dialóg: <i>prehovor 2+ postáv</i><br>scénické poznámky: komentár autora, <b>mimojazykový konektor</b>"
+            },
+            {
+                "question": "premiéra",
+                "answer": "prvé predstavenie"
+            },
+            {
+                "question": "derniéra",
+                "answer": "posledné predstavenie"
+            },
+            {
+                "question": "repríza",
+                "answer": "opakované predstavenie"
+            }
+        ]
+    ],
+    [
+        [
+            "L",
+            "Frazeologizmy"
+        ],
+        [
+            {
+                "question": "niesť Ježisov kríž",
+                "answer": "prijať utrpenie"
+            },
+            {
+                "question": "múdry ako Salamún",
+                "answer": "veľmi múdry človek"
+            },
+            {
+                "question": "judáš",
+                "answer": "zradca"
+            },
+            {
+                "question": "neveriaci Tomáš",
+                "answer": "ničomu neverí, všetko potrebuje overiť"
+            },
+            {
+                "question": "byť v Adamovom/Evinom rúchu",
+                "answer": "byť úplne nahý"
+            },
+            {
+                "question": "ležať ako lazár",
+                "answer": "byť dlho chorý na lôžku"
+            },
+            {
+                "question": "augiášov chliev",
+                "answer": "extrémne zanedbané aebo špinavé prostredie"
+            },
+            {
+                "question": "verná ako Penelope",
+                "answer": "absolútna vernosť/oddanosť"
+            },
+            {
+                "question": "achillova päta",
+                "answer": "zranitelné miesto"
+            },
+            {
+                "question": "damoklov meč",
+                "answer": "hroziace nebezpečenstvo, nevieme kedy príde"
+            },
+            {
+                "question": "pyrrhovo víťazstvo",
+                "answer": "víťazstvo dosiahnuté za toľkých strát, že ho nemožno označiť za vížazstvo"
+            },
+            {
+                "question": "trójsky kôň",
+                "answer": "niečo, čo sa tvári ako darček, prináša však nebezpečenstvo"
+            },
+            {
+                "question": "niesť Ježisov kríž",
+                "answer": "prijať utrpenie"
+            },
+            {
+                "question": "pandorina skrinka",
+                "answer": "zdroj problémov/nešťastia"
+            }
+        ]
+    ],
+    [
+        [
+            "G",
+            "Nadvetná syntax"
+        ],
+        [
+            {
+                "question": "druhy konektorov",
+                "answer": "obsahový, jazykový, mimojazykový"
+            },
+            {
+                "question": "rozvíjanie textu(spôsoby)",
+                "answer": "<i>retrospektívne</i> (vraciame sa k prvej vete)<br><i>perspektívne</i> (podstata až na konci)"
+            },
+            {
+                "question": "slovosled môže byť",
+                "answer": "objektívny, subjektívny"
+            },
+            {
+                "question": "druhy modifikácie vetnej skladby",
+                "answer": "vytýčený vetný člen<br>pripojený vetný člen<br>osamostatnený vetný člen<br>elipsa<br>apoziopéza<br>parentéza<br>propiopéza"
+            },
+            {
+                "question": "horizontálne členenie textu",
+                "answer": "napr.<br>odsek(próza)<br> strofa(poézia)<br> výstup(dráma)"
+            },
+            {
+                "question": "vertikálne členenie textu",
+                "answer": "farebnosť/veľkosť/druh pśsma"
+            },
+            {
+                "question": "druhy odsekov",
+                "answer": "<i>tvrdý</i>: začína na podstatné/prídavné meno<br><i>mäkký</i>: všetko ostatné<hr><i>príznakový</i>: vstup autora do textu<br><i>nepríznakový</i>: nadväznosť na posledné slovo predchádzajuceho odseku"
+            },
+            {
+                "question": "druhy kapitol",
+                "answer": "rámcujúca<br>kulminujúca<br>otvorená"
+            },
+            {
+                "question": "druhy rozprávačov",
+                "answer": "vševediaci<br>priamy<br>autorský<br>oko kamery"
+            },
+            {
+                "question": "typy dialógu",
+                "answer": "cyklický<br>symetrický<br>asimetrický"
+            }
+        ]
+    ],
+    [
+        [
+            "L",
+            "Slovenská medzivojnová dráma"
+        ],
+        [
+            {
+                "question": "divadlá",
+                "answer": "SND: Bratislava<br>Východoslovenské: Košice<br>J. G. Tajovského: Zvolen<br>Jána Palárika: Trnava<br> Jonáša Záborského: Prešov"
+            },
+            {
+                "question": "delenie",
+                "answer": "20. roky<br>návrat k starším autorom: Hviezdoslav, Kukučín, Timrava, Palárik<hr>30.roky<br><i>psychologické hry</i>: Július Barč Ivan, Ivan Stodola<br><i>veselohry:</i>F. Urbanek<hr>40.roky<br>psychologické hry, expresionizmus<br>Peter Zvon"
+            },
+            {
+                "question": "herci",
+                "answer": "Bielik<br>Kroner<br>Borodáč<br>Hana Meličková<br>O. Borodáčová<br>Andrej Bagar"
+            },
+            {
+                "question": "diela J. Barč Ivana",
+                "answer": "<i>veselohry</i>: Mastný hrniec<br><i>psychologické hry</i>: Matka<br><i>spoločenské hry</i>: 3000 ľudí"
+            },
+            {
+                "question": "všeobecná charakteristika-Matka",
+                "answer": "skladá sa z 3 dejstiev<br>nájdeme v ňom známky expresionizmu<br>odohráva sa v Krompakoch<br>mystické prvky: predtuchy<hr><i>interpersonálny konflikt</i>: medzi Paľom a Jano<br><i>sociálny konflikt</i>: odchod do Ameriky"
+            },
+            {
+                "question": "postavy diela Matka",
+                "answer": "<b>Anna Pavlička</b><br>má predtuchy, ktoré sa napĺňajú<br>jej meno sa dozvedáme v poslednom dejstve<hr><b>Ján</b><br>starší brat, surovejší po otcovi<hr><b>Paľo</b><br>miernejší, vždy ustúpi, je po mame"
+            },
+            {
+                "question": "všeobecná charakteristika- Mastný hrniec",
+                "answer": "<i>inšpirácia</i>: Komédia o hrnci-Platón<br>odohráva sa v Ťuťotíne-ako Kocúrkovo<br>zápletka začína zámenou postáv<br><i>kritika malomešťanov</>"
+            },
+            {
+                "question": "postavy diela Mastný hrniec",
+                "answer": "<b>Baltazár Babík</b><br>profesor biológie, spokojný so životom učiteľa<hr><b>Mahuliena</b><br>manželka Baltazára<br>patrila do meštianskej vrstvy, už sa jej nedostáva toľko úcty"
+            },
+            {
+                "question": "diela Ivana Stodoly",
+                "answer": "<i>veselohry</i>: Jožko Púčik a jeho kariéra<br><i>psychologické hry</i>: Bačova Žena"
+            },
+            {
+                "question": "Jožko Púčik a jeho kariéra",
+                "answer": "satira na falošne chápaný humanizmus<hr>postavy<br><i>Jožko Púčik</i>-nežný, svedomitý<br><i>šéf Rohatý</i>-falošný,zlý na Púčika"
+            },
+            {
+                "question": "Bačova žena",
+                "answer": ""
+            },
+            {
+                "question": "všeobecná charakteristika- Tanec nad plačom",
+                "answer": "kompozícia<br>prológ<br>3 obrazy<br>epilóg"
+            }
+        ]
+    ],
+    [
+        [
+            "L",
+            "Staroveká literatúra"
+        ],
+        [
+            {
+                "question": "delenie starovekej literatúry",
+                "answer": "<b>orientálna</b><br><i>sumerská<br>egyptská<br>hebrejská<br>indická</i><hr><b>antická</b><br><i>rímska<br>grécka</i>"
+            },
+            {
+                "question": "znaky starovekej literatúry",
+                "answer": "<b>anamké</b>= osudovosť<br>kalokagatia<br><b>apoteóza</b>- premena človeka na boha<br>písanie príbehov do veľkých epických diel<br>prítomnosť bohov s <b>ľudskými vlastnosťami</b><br>vznik drámy"
+            },
+            {
+                "question": "Epos o Gilgamešovi - charakteristika",
+                "answer": "neznámy autor<br>napísaní na 12 hlinených tabúľ<br>skladá sa z dvoch častí"
+            },
+            {
+                "question": "Epos o Gilgamešovi - obsah",
+                "answer": "Mocný vládca Gilgameš z 2/3 boh a z 1/3 človek je neobľúbený medzi ľudmi, prosia bohov o pomoc. Bohovia vytvoria mocného muža Enkiduho. Po boji sa z nich stanú priatelia.<hr>Enkidu zomiera a Gilgameš sa rozhodne hľadať tajomstvo nesmrtelnosti.Nedarí sa mu ju nájsť<hr><i>Nemôže nájsť večný život človek, môže si však zachovať večné meno</i>"
+            },
+            {
+                "question": "epos - charakteristika",
+                "answer": "má epickú širku, pôvodne veršované<hr><i>dobrodružné,alegorické,duchovné,rytierske</i><hr><b>kompozícia</b><br><i>propozícia<br>invokácia<br>enumerácia<br>opis boja<br>deux ex machina<br>epizódne časti<br>zázračné prvky<br>peronácia-ponaučenie</i>"
+            },
+            {
+                "question": "Biblia",
+                "answer": "<b>Starý zákon</b><br>judaizmus aj kresťanstvo<br>apoštoli<br>dejepisné, náučné, proročné knihy<hr><b>5 kníh mojžisových</b><br>Genezis<br>Exodus<br>Leviticus<br>Numeri<br>Deuteronomium<hr><b>Nový zákon</b><br>život Ježisa Krista<br>kresťanstvo<br>podobenstvá"
+            },
+            {
+                "question": "báj/mýtus",
+                "answer": "epický útvar zobrazujúci primitívny pohľad na vznik vecí"
+            },
+            {
+                "question": "antický grécky hrdina",
+                "answer": "muž<br>kalokagatia<br>poloboh - nadľudské schopnosti<br>idealizácia postáv<br>boj s príšerami<br>má dobré vlastnosti"
+            },
+            {
+                "question": "antická grécka epika",
+                "answer": "je veršovaná a využíva časomerný veršový systém<br><b>Homér</b>: <i>Ilias, Odysea</i><hr><b>Ezop</b> - bájky"
+            },
+            {
+                "question": "bájka",
+                "answer": "krátke epické dielo, pomocou <b>alegórie</b> a <b>inotajov</b> zobrazuje ľudí ako zvieratá. Vždy obsahuje <b>ponaučenie</b>."
+            },
+            {
+                "question": "antická grécka dráma",
+                "answer": "dodržiava Aristotelovu trojjednotu(<i>miesta,času,deja</i>)<hr>tragédia: vznešené témy, hrdina bojuje za národ.<b>na konci zomiera</b><br>komédia: má prekvapivý koniec"
+            },
+            {
+                "question": "Antigona - Sofokles",
+                "answer": "skladá sa z: <i>prológu, 5 dejstiev, epilógu</i><br>prostredie: palác v Tébach a jeho okolie<br>rozprávač: náčelník/zbor<br><b>téma:</b> pochovanie brata<br><b>idea: </b>nemáme byť sebeckí<hr><b>postavy</b><br>Kreón<br>Eurydika<br>Antigona, Isména<br>Eteokles, Polyneikos<br>Teiresias<br>Haimón"
+            },
+            {
+                "question": "antická rímska lyrika",
+                "answer": "<b>Horacius</b><br>satira, óda<br>zlatá stredná cesta<hr><b>Vergílius</b><br>roľnícke a banícke básne<br>Elenoas, Aeneas<hr><b>Ovidius</b><br>o láske, umení milovať<br>Metamorfózy, Umenie milovať, Lásky"
+            },
+            {
+                "question": "antická rímska epika",
+                "answer": "<b>Caesar</b><br>Zápisky o vojne v Gálii<hr>Marcus Tullius Cicero<br>O senáte, O zákonoch, O štáte"
+            }
+        ]
+    ],
+    [
+        [
+            "L",
+            "Stredoveká Literatúra"
+        ],
+        [
+            {
+                "question": "delenie stredovekej literatúry",
+                "answer": "mestká svetská<br>feudálna svetská<br>feudálna náboženská"
+            },
+            {
+                "question": "znaky a charakteristika stredovekej literatúry",
+                "answer": "<b>ora et labora - modli sa a pracuj</b><br>začiatok: 476- zánik Západorímskej ríše<br>koniec: 1492- objavenie Ameriky/ 1455- knihtlač/ 1453- pád Konštantinopolu<hr>imitácia<br>parafrázovanie<br><b>univerzáliá</b><br>formalita<br>anonymita<br><b>transcendentálnosť</b><br>idealizácia a typizácia<br>mysticizmus<br><b>funkčný synkretizmus</b>"
+            },
+            {
+                "question": "mestká svetská literatúra - žánre",
+                "answer": "fablieaux:<i> satiristická veršovaná poviedka</i>"
+            },
+            {
+                "question": "feudálna svetská literatúra - žánre",
+                "answer": "hrdinksý epos<br>dvorná/kurtoázna lyrika"
+            },
+            {
+                "question": "feudálna náboženská literatúra - žánre",
+                "answer": "modlitby a kázne<br>hagiografia: <i>životopis svätca</i><br>apokryf: <b>neoficiálny životopis svätca, nie je súčasťou Biblie</b><br>exemplum<br>morality, mystérium, pašiove hry- dráma"
+            },
+            {
+                "question": "stredoveký hrdina",
+                "answer": "<b>rytier</b><br>oddaný kráľovi, je vždy čestný kresťan. Má úctu k urodzenej žene<hr><b>svätec</b><br>najskôr je pohan, nájde si cestu k viere, zázraky"
+            },
+            {
+                "question": "Rytiersky epos - všeobecná charakteristika",
+                "answer": "obsahujú vždy zázračné prvky<br>nazývané aj piesne<br>zbierka Piesne o skutkoch- chanson de geste<hr>Pieseň o Cidovi<br>Pieseň o Rolandovi<br>eposi o kráľovi Artušovi<br>Tristan a Izolda<br>Karolínsky epos"
+            },
+            {
+                "question": "zázračné prvky v rytierskych eposoch",
+                "answer": "Pieseň o Cidovi: <b>kôň Babieca</b><br>Pieseň o Rolandovi: <b>meč Durandal a roh Olifant</b><br>eposi o kráľovi Artušovi: <b>meč Excalibur</b>"
+            },
+            {
+                "question": "delenie stredovekej slovenskej literatúry",
+                "answer": "<b>staroslovienske</b> obdobie<br>9.-10. storočie<hr><b>latinské obdobie</b><br>11.-15. storočie"
+            },
+            {
+                "question": "Solúnski bratia",
+                "answer": "príchod: <b>863</b><br>prišli na pozvanie kniežaťa Rastislava<br>ich úlohou bolo šírenie kresťanstva v <b>zrozumitelnom</b> jazyku<br><b>nový jazyk: staroslovienčina<br>nové písmo: hlaholika</b><br>zakladali učilištia- noví kňazi"
+            },
+            {
+                "question": "literárna tvroba - Cyril a Metod",
+                "answer": "dodržiava Aristotelovu trojjednotu(<i>miesta,času,deja</i>)<hr>tragédia: vznešené témy, hrdina bojuje za národ.<b>na konci zomiera</b><br>komédia: má prekvapivý koniec"
+            },
+            {
+                "question": "?",
+                "answer": "?"
+            },
+            {
+                "question": "?",
+                "answer": "?"
+            },
+            {
+                "question": "?",
+                "answer": "?"
+            }
+        ]
+    ],
+    [
+        [
+            "G",
+            "Súvetie"
+        ],
+        [
+            {
+                "question": "jednoduché súvetie môže byť",
+                "answer": "priraďovacie<br>podraďovacie"
+            },
+            {
+                "question": "druhy priraďovacích súvetí",
+                "answer": "<i>zlučovacie</i>: a, i, aj, ani, raz-raz, sotva-potom, najprv-potom...<br><i>stupňovacie</i>: ba, nielenže- ale aj...<br><i>odporovacie</i>: a, ale, no, lež, avšak, síce-však...<br><i>vylučovacie</i>: alebo, či, buď-alebo, či-či..."
+            },
+            {
+                "question": "druhy VV podraďovacích súvetí",
+                "answer": "podmetová<br>prísudková<br>predmetová<br>prívlastková<br>príslovková: miestna, časová, spôsobová, príčinná"
+            }
+        ]
+    ],
+    [
+        [
+            "G",
+            "Veršové systémy"
+        ],
+        [
+            {
+                "question": "čo je to stopa",
+                "answer": "najmenšia jednotka verša.<br>úsek verša, ktorý sa skladá z krátkych (U) a dlhých (-) slabík"
+            },
+            {
+                "question": "aké druhy stôp poznáme",
+                "answer": "<i>trochej</i>: - U<br><i>jamb</i>: U -<br><i>spondej</i>: - -<br><i>daktyl</i>: - U U"
+            },
+            {
+                "question": "druhy veršových systémov(vymenovanie)",
+                "answer": "časomerný<br>sylabický<br>sylabotonický<br>tonický"
+            },
+            {
+                "question": "časomerný veršový systém",
+                "answer": "založený na striedaní dlhých a krátkych slabík<hr>druhy<br><i>hexameter<br>pentameter<br>elegické distichon</i>"
+            },
+            {
+                "question": "sylabický veršový systém",
+                "answer": "dodržiava rovnaký počet slabík vo verši"
+            },
+            {
+                "question": "sylabotonický veršový systém",
+                "answer": "je založený na striedaní prízvučných a neprízvučných slabík"
+            },
+            {
+                "question": "tonický veršový systém",
+                "answer": "založený na rytmickom opakovaní prízvuku<br><b>pre slovenčinu nevhodný</b>"
+            }
+        ]
+    ],
+    [
+        [
+            "G",
+            "Veta"
+        ],
+        [
+            {
+                "question": "vety podľa zloženia",
+                "answer": "<b>jednoduchá veta</b>: holá/rozvitá<hr><b>súvetie</b>: jednoduché(priraďovacie, podraďovacie), zložené"
+            },
+            {
+                "question": "vety podľa členitosti",
+                "answer": "<b>jednočlenná</b>: slovesná/neslovesná<hr><b>dvojčlenná</b>: úplná/neúplná"
+            },
+            {
+                "question": "vety podľa obsahu",
+                "answer": "oznamovacia<br>opytovacia<br>rozkazovacia<br>zvolacia<br>želacia"
+            }
+        ]
+    ],
+    [
+        [
+            "G",
+            "Zvuková stránka jazyka"
+        ],
+        [
+            {
+                "question": "samohlásky",
+                "answer": "<i>dlhé</i>: á, é, í, ó, ú, ý<br><i>krátke</i>: a, e, i, o, u, y, ä<br><i>dvojhlásky</i>: ia, ie, iu, ô"
+            },
+            {
+                "question": "spoluhlásky",
+                "answer": "<i>tvrdé</i>: d, t, n, l, g, k, h, ch<br><i>mäkké</i>: ď, ť, ň, ľ, š, č, dz, dˇy, ž, j, c<br><i>obojaké</i>: b, p, m, r, s, z, v, f"
+            },
+            {
+                "question": "slabikotvorné spoluhlásky",
+                "answer": "r, ŕ, l, ĺ"
+            },
+            {
+                "question": "znelé a neznelé párové",
+                "answer": "ž, z, g, dz, b, d, ď, dž, h, v<hr>š, s, k, c, p, t, ť, č, ch, f"
+            },
+            {
+                "question": "znelé nepárové",
+                "answer": "m, n ,r, ŕ, l, ĺ, ľ, ň"
+            }
+        ]
+    ]
+]

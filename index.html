@@ -6,22 +6,28 @@
     <title>Hlavná stránka</title>
     <link rel="stylesheet" href="styles/style.css">
 </head>
-<body>
-    <h1 id="title">Príprava na maturitu</h1>
+<body onload="loadQuestions()">
+    
+    <script src="/code/mainMenu.js"></script>
+    <script src="/code/questionsManager.js"></script>
+    
+    <h1 id="title" >Príprava na maturitu</h1>
     <hr>
     <div class="mainPageButtonArea">
         <a href="pages/flashcardsMenu.html">
-            <button>Flashcards</button>
+            <button id="startApp">Precvičiť</button>
         </a>
-        <a href="pages/maturitneTesty.html">
-            <button>Maturitné testy</button>
-        </a>
-        <a href="pages/WIP.html">
-            <button>Materiály</button>
+        <a href="pages/more.html">
+            <button id = "moreOpt">Ďalšie</button>
         </a>
     </div>
     <a href="pages/stats.html">
         <button id="statsButton">spat</button>
     </a>
+    
+    <div id="myChart">
+        <canvas id="mainChart"></canvas>
+    </div>
+
 </body>
 </html>

@@ -5,6 +5,15 @@
     --buttonColor: #F2765E;
     --buttonHoverColor: #f1907d;
     --secondaryButtonColor: #315B8C;
+    --red : #ffadad;
+    --orange: #ffd6a5;
+    --yellow: #fdffb6;
+    --green: #caffbf;
+    --blue: #9bf6ff;
+    --darkBlue : #a0c4ff;
+    --purple: #bdb2ff;
+    --pink : #ffc6ff;
+    --white : #fffffc; 
 }
 /*:root{
     --backdropColorDarker : #a9cbb7ff;
@@ -20,17 +29,38 @@
         width: 90%;
         margin-left: auto;
         margin-right: auto;
-        margin-top: 25%;
+        margin-top: 80%;
+    }
+
+    .moreButtons {
+        border-width: 1px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 50%;
+        text-align: center;
+    }
+
+    .moreButtons button {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
     }
 
     .mainPageButtonArea button {
         display: block;
-        padding: 5px;
-        margin: 5px;
+        padding: 20px;
+        margin: 10px;
         margin-left: auto;
         margin-right: auto;
         width: fit-content;
-        font-size: x-large;
+        font-size: xx-large;
+    }
+    #startApp{
+        background-color: #bdb2ff;
+    }
+
+    #moreOpt{
+        background-color: #9bf6ff;
     }
 
     .flashcardsSelectionArea {
@@ -43,19 +73,23 @@
     }
 
     #buttonArea button {
-        display: block;
-        padding: 5px;
-        margin: 5px;
+        display: flex;
+        padding: 1%;
+        height: 150px;
+        margin: 1%;
         margin-left: auto;
+        box-shadow: none;
         margin-right: auto;
-        width: fit-content;
+        width: 100%;
         font-size: x-large;
+        vertical-align: top;
+        text-align: left;
     }
 
     #backButton {
-        position: fixed;
-        background-color: var(--secondaryButtonColor);
-        mask-image: url("../assets/home.png");
+        position:fixed;
+        background-color: var(--textColor);
+        mask-image: url("../assets/back.png");
         mask-size: contain;
         mask-repeat: no-repeat;
         mask-position: center;
@@ -83,7 +117,6 @@
         width: 95%;
         height: 500px;
         border-width: 1px;
-        border-style: dashed;
         margin-left: auto;
         margin-right: auto;
         margin-top: 5%;
@@ -96,6 +129,7 @@
         margin-left: auto;
         margin-right: auto;
         font-size: medium;
+        background-color: var(--orange);
     }
     .flashcardImpressionButtons{
         width: 95%;
@@ -187,7 +221,7 @@
 }
 
 body {
-    background: linear-gradient(to top,var(--backdropColorDarker),var(--backdropColorLighter));
+    background: var(--white);
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
@@ -196,15 +230,13 @@ button {
     background-color: var(--buttonColor);
     cursor: pointer;
     border-radius: 5px;
-    border-style: hidden;
+    border-style:solid;
+    border-width: 3px;
+    border-color: inherit;
+    box-shadow: 4px 4px;
     user-select: none;
 }
 
-* {
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    color: var(--textColor);
-    text-decoration: none;
-}
 
 #title {
     text-align: center;
@@ -224,5 +256,14 @@ hr{
     right: 0;
     /*background-image: url("assets/flip.png");*/
 }
+@font-face {
+  font-family: customFont; /* set name */
+  src: url(/assets/Solway-Regular); /* url of the font */
+}
 
+* {
+    font-family: customFont;
+    color: var(--textColor);
+    text-decoration: none;
+}
 @media only screen and (min-width: 600px) {}
